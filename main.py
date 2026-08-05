@@ -1,6 +1,9 @@
 import math
 import os
 
+if os.name == 'nt':
+    os.system('')
+
 FILL = True
 
 L = 60
@@ -21,8 +24,6 @@ ys = [p[1] for p in pts]
 min_x, max_x = min(xs), max(xs)
 min_y, max_y = min(ys), max(ys)
 
-minmax_xy = {}
-
 def to_grid(x, y):
     return int(x), int((y - min_y) / (max_y - min_y) * (h - 1))
 
@@ -34,4 +35,4 @@ for x, y, t in pts:
     grid[h - 1 - gy][int(w / 2) - gx] = "*"
 
 for row in grid:
-    print("\x1b[1;31m".join(row))
+    print("\x1b[1;31m" + "".join(row) + "\x1b[0m")
