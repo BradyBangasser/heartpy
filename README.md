@@ -17,10 +17,10 @@ A simple, dependency-free Python script that renders a responsive, red ASCII art
 4. Run the script:
    ```bash
    python heart.py
-```
+   ```
 
-   ### OR
-```bash
-curl https://raw.githubusercontent.com/BradyBangasser/heartpy/refs/heads/main/main.py | python3
-```
+### OR
+   ```bash
+   curl https://raw.githubusercontent.com/BradyBangasser/heartpy/refs/heads/main/main.py | python3
+   ```
    
